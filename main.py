@@ -192,6 +192,7 @@ def add_ticket(cart, prices):
     choose_type()
 
     # 12.1	Na podstawie wyboru odczytaj cenę z cennika
+    print(ticket["discount"], ticket["type"], ticket["validity"])
     ticket["price"] = prices[ticket["discount"]][ticket["type"]][ticket["validity"]]
     # 13.1	Dodaj bilet do listy koszyk.
     cart.append(ticket)
@@ -209,4 +210,5 @@ def main():
     while True:
         display_menu(cart, prices)
 
-    
+if __name__ == "__main__":    
+    main()
